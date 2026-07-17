@@ -37,11 +37,11 @@ Python · SQLite · Gradio · Plotly · Pandas · Hugging Face Transformers · U
 
 ## Example Queries
 
-What is the total transaction volume by transaction type?
-How many transactions were flagged as fraud?
-Which accounts sent the most money overall?
-What is the average transaction amount by hour of day?
-Which transaction type has the highest fraud rate?
+-What is the total transaction volume by transaction type?
+-How many transactions were flagged as fraud?
+-Which accounts sent the most money overall?
+-What is the average transaction amount by hour of day?
+-Which transaction type has the highest fraud rate?
 
 ## How to Run
 
