@@ -72,4 +72,4 @@ Results + Chart + AI Insight
 **Shyama Sodha**
 
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-ssodha3-yellow)](https://huggingface.co/ssodha3)
-[![GitHub](https://img.shields.io/badge/GitHub-Ssodha3-black)](https://github.com/Krupa1420)
+[![GitHub](https://img.shields.io/badge/GitHub-Ssodha3-black)](https://github.com/Ssodha3)
